@@ -1,0 +1,21 @@
+{
+  "model": {},
+  "data": {
+    "dataset": "data/PreTrainingFt_Pull",
+    "sample_weights_cfg": {
+      ".": 1.0
+    },
+    "workers": 2,
+    "augment": false
+  },
+  "training": {
+    "strategy": "fsdp2",
+    "checkpoint": "checkpoints/Spirit-v1.8-Franka",
+    "output": "outputs/Spirit-v1.8-Franka/finetune",
+    "steps": 20000,
+    "warmup_steps": 1000,
+    "batch_size": 32,
+    "log_every": 25,
+    "deterministic": false
+  }
+}
