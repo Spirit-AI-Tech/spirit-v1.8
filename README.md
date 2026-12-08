@@ -140,7 +140,9 @@ Task switching pauses execution. The current pose is preserved on startup;
 add `--home-on-start` to reset the robot and move to the configured home.
 
 The generic model interface is
-`SpiritExecutor.infer(observation, task, embodiment=...)` in `inference/executor.py`.
+`SpiritExecutor.infer(observation, task, embodiment=...)` in `inference/executor.py`
+(or `DuoRTSpiritExecutor` / `--backend duort [--fast-precision {bf16,fp8}] [--async-slow]`
+when [DuoRT](https://github.com/duort-project/duort) is installed).
 
 ## Finetune Guide
 
